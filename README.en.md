@@ -94,17 +94,17 @@ Technologies from my earlier and recent projects, as well as tools I'm exploring
 
 Economic strategy game with negotiation, asymmetric characters and a pixel-art interface.
 
-### [ChatiA](https://github.com/Alefk1708/chatia-fastapi-v2-backend)
+### [Tomate MTM-1118 · Linux](https://github.com/Alefk1708/tomate-mtm1118-linux)
 
-`Python · FastAPI · Supabase`
+`Python · Linux · DRM/EVDI · USB HID · uinput`
 
-AI chat backend with model integration and summarized conversation memory.
+Independent driver developed through reverse engineering to integrate the Tomate MTM-1118 pen display into the Linux desktop, with USB video, pen pressure and calibration.
 
-### [StreamForge](https://github.com/Alefk1708/StreamForge)
+### [Nexus Network Binder](https://github.com/Alefk1708/NexusNetworkBinder)
 
-`Next.js · WebRTC · Redis`
+`C# · .NET 8 · WPF · Windows Networking`
 
-P2P streaming studio designed for limited-bandwidth connections.
+Windows application for directing traffic across network interfaces, with route management, firewall, proxy and diagnostic tools.
 
 ## <img src="pixel-profile/quest.svg" width="26" height="26" alt=""> Current quests
 

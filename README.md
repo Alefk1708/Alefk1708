@@ -94,17 +94,17 @@ Extensão para geração de malhas 3D, com otimização de RAM e VRAM para GPUs 
 
 Jogo de estratégia econômica com negociação, personagens assimétricos e interface pixel art.
 
-### [ChatiA](https://github.com/Alefk1708/chatia-fastapi-v2-backend)
+### [Tomate MTM-1118 · Linux](https://github.com/Alefk1708/tomate-mtm1118-linux)
 
-`Python · FastAPI · Supabase`
+`Python · Linux · DRM/EVDI · USB HID · uinput`
 
-Backend para chat com IA, integração de modelos e memória resumida por conversa.
+Driver independente desenvolvido por engenharia reversa para integrar a mesa digitalizadora Tomate MTM-1118 ao desktop Linux, com vídeo via USB, caneta com pressão e calibração.
 
-### [StreamForge](https://github.com/Alefk1708/StreamForge)
+### [Nexus Network Binder](https://github.com/Alefk1708/NexusNetworkBinder)
 
-`Next.js · WebRTC · Redis`
+`C# · .NET 8 · WPF · Windows Networking`
 
-Estúdio de transmissão P2P voltado a conexões com largura de banda limitada.
+Aplicativo para Windows que permite direcionar tráfego entre interfaces de rede, com gerenciamento de rotas, firewall, proxy e ferramentas de diagnóstico.
 
 ## <img src="pixel-profile/quest.svg" width="26" height="26" alt=""> Missões atuais
 
